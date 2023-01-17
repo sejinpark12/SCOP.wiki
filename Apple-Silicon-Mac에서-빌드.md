@@ -55,7 +55,7 @@ $ cmake --build out
 > 그렇지만 일단 위의 방법을 권장.
 
 ## 참고
-- http://seyong.me/macos/run-x86-terminal-app-with-apple-silicon/#fn:2
+- http://seyong.me/macos/run-x86-terminal-app-with-apple-silicon
 - https://velog.io/@bokyungkim/M1-%EB%A7%A5%EC%97%90%EC%84%9C-x86-%ED%84%B0%EB%AF%B8%EB%84%90-%EB%AA%85%EB%A0%B9-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0-symbols-not-found-for-architecture-arm64-%EC%97%90%EB%9F%AC
 - https://xo.dev/m1-terminal-environment-setup/
 - https://stackoverflow.com/questions/67386941/using-x86-libraries-and-openmp-on-macos-arm64-architecture
